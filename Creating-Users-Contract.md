@@ -1,4 +1,3 @@
-### ## Creating Contract
 
 I have created a sample contract which can do actions like add new user, modify user name and tokens and get user details. This user object will have fields as account, username and tokens.
 
